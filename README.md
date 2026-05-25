@@ -1,6 +1,6 @@
 # Hinglish Sentiment Analysis
 
-A resume-ready NLP project for classifying Hinglish text into **negative**, **positive**, and **neutral** sentiment.
+A lightweight NLP project for classifying Hinglish text into **negative**, **positive**, and **neutral** sentiment.
 
 The project focuses on a common evaluation pitfall in synthetic NLP datasets: paraphrase leakage. It builds a grouped Hinglish dataset and uses a group-aware split so variants of the same base sentence never appear in both training and test sets.
 
@@ -16,18 +16,18 @@ The project focuses on a common evaluation pitfall in synthetic NLP datasets: pa
 
 ```text
 .
-├── main.py
-├── requirements.txt
-├── README.md
-├── LICENSE
-└── outputs/                 # generated after training
-    ├── hinglish_sentiment_dataset.csv
-    ├── results.csv
-    ├── metrics.json
-    ├── classification_report.txt
-    ├── confusion_matrix.png
-    ├── model_scores.png
-    └── hinglish_sentiment_model.joblib
+|-- main.py
+|-- requirements.txt
+|-- README.md
+|-- LICENSE
+`-- outputs/                 # generated after training
+    |-- hinglish_sentiment_dataset.csv
+    |-- results.csv
+    |-- metrics.json
+    |-- classification_report.txt
+    |-- confusion_matrix.png
+    |-- model_scores.png
+    `-- hinglish_sentiment_model.joblib
 ```
 
 ## Quick Start
@@ -77,13 +77,6 @@ After training, open the `outputs/` folder to inspect:
 - `confusion_matrix.png`: class-level error visualization
 - `model_scores.png`: summary chart
 - `hinglish_sentiment_model.joblib`: saved inference pipeline
-
-## Resume Talking Points
-
-- Built an end-to-end NLP pipeline for Hinglish sentiment classification.
-- Designed a leakage-resistant synthetic benchmark using group-aware splitting.
-- Implemented reproducible training, evaluation, artifact generation, and command-line inference.
-- Preserved sentiment-critical negation tokens during preprocessing.
 
 ## License
 
